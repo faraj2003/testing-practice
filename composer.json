@@ -1,0 +1,7 @@
+{
+    "name": "farajislam/my_test_project",
+    "description": "learning",
+    "require-dev": {
+        "phpunit/phpunit": "^12.5"
+    }
+}
